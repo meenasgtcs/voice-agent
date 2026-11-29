@@ -1,0 +1,817 @@
+{
+  "restaurant": "Bite N Eat Dindigul Biriyani",
+  "currency": "MYR",
+  "source": "foodpanda listing (delivery-app prices) - VERIFY against in-store prices",
+  "items": [
+    {
+      "id": "bhindi-fry",
+      "name": "Bhindi Fry",
+      "category": "Vegetable Starters",
+      "price_rm": 20.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "idhicha-kozhi-chukka",
+      "name": "Idhicha Kozhi Chukka",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chicken-lollypop-vepudu",
+      "name": "Chicken Lollypop Vepudu",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "andra-chicken-fry",
+      "name": "Andra Chicken Fry",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "moru-moru-chicken",
+      "name": "Moru Moru Chicken",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "nallampatti-kozhi-varuval",
+      "name": "Nallampatti Kozhi Varuval",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "nizam-chicken",
+      "name": "Nizam Chicken",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "vayanadu-chicken",
+      "name": "Vayanadu Chicken",
+      "category": "Chicken Starters",
+      "price_rm": 27.38,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chilli-fish",
+      "name": "Chilli Fish",
+      "category": "Seafood Starters",
+      "price_rm": 21.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "crab-podimass",
+      "name": "Crab Podimass",
+      "category": "Seafood Starters",
+      "price_rm": 32.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "dragon-prawn",
+      "name": "Dragon Prawn",
+      "category": "Seafood Starters",
+      "price_rm": 31.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "fish-65",
+      "name": "Fish 65",
+      "category": "Seafood Starters",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "fish-varutha-kari",
+      "name": "Fish Varutha Kari",
+      "category": "Seafood Starters",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chettinadu-uricha-nandu",
+      "name": "Chettinadu Uricha Nandu",
+      "category": "Seafood Starters",
+      "price_rm": 31.8,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "hot-garlic-prawn",
+      "name": "Hot Garlic Prawn",
+      "category": "Seafood Starters",
+      "price_rm": 31.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "prawn-milagu-varuval",
+      "name": "Prawn Milagu Varuval",
+      "category": "Seafood Starters",
+      "price_rm": 30.8,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "squid-pepper-roast",
+      "name": "Squid Pepper Roast",
+      "category": "Seafood Starters",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "tawa-fried-prawn",
+      "name": "Tawa Fried Prawn",
+      "category": "Seafood Starters",
+      "price_rm": 31.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "moru-moru-nethili",
+      "name": "Moru Moru Nethili",
+      "category": "Seafood Starters",
+      "price_rm": 19.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "fish-polichadhu",
+      "name": "Fish Polichadhu",
+      "category": "Seafood Starters",
+      "price_rm": 21.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "ungal-meenavan-fish",
+      "name": "Ungal Meenavan Fish",
+      "category": "Seafood Starters",
+      "price_rm": 21.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "kaikari-poondu-saaru",
+      "name": "Kaikari Poondu Saaru",
+      "category": "Soup",
+      "price_rm": 8.9,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "kozhi-milagu-saaru",
+      "name": "Kozhi Milagu Saaru",
+      "category": "Soup",
+      "price_rm": 13.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "nandu-milagu-saaru",
+      "name": "Nandu Milagu Saaru",
+      "category": "Soup",
+      "price_rm": 20.72,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "green-peas-masala",
+      "name": "Green Peas Masala",
+      "category": "Veg Gravy",
+      "price_rm": 13.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mix-veg-masala",
+      "name": "Mix Veg Masala",
+      "category": "Veg Gravy",
+      "price_rm": 16.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mushroom-masala",
+      "name": "Mushroom Masala",
+      "category": "Veg Gravy",
+      "price_rm": 16.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "yellow-dhal-tadka",
+      "name": "Yellow Dhal Tadka",
+      "category": "Veg Gravy",
+      "price_rm": 14.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "bhindi-masala",
+      "name": "Bhindi Masala",
+      "category": "Veg Gravy",
+      "price_rm": 17.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "paneer-butter-masala",
+      "name": "Paneer Butter Masala",
+      "category": "Veg Gravy",
+      "price_rm": 20.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "aloo-gobi-masala",
+      "name": "Aloo Gobi Masala",
+      "category": "Veg Gravy",
+      "price_rm": 15.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "karaikudi-prawn-masala",
+      "name": "Karaikudi Prawn Masala",
+      "category": "Seafood Gravy",
+      "price_rm": 31.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "poondu-meen-kozhambu",
+      "name": "Poondu Meen Kozhambu",
+      "category": "Seafood Gravy",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "szechusn-squid",
+      "name": "Szechusn Squid",
+      "category": "Seafood Gravy",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "crab-kadai-curry",
+      "name": "Crab Kadai Curry",
+      "category": "Seafood Gravy",
+      "price_rm": 32.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "prawn-milagu-masala",
+      "name": "Prawn Milagu Masala",
+      "category": "Seafood Gravy",
+      "price_rm": 29.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "methi-fish-masala",
+      "name": "Methi Fish Masala",
+      "category": "Seafood Gravy",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "madurai-fish-curry",
+      "name": "Madurai Fish Curry",
+      "category": "Seafood Gravy",
+      "price_rm": 22.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "squid-masala",
+      "name": "Squid Masala",
+      "category": "Seafood Gravy",
+      "price_rm": 29.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "methi-murg-masala",
+      "name": "Methi Murg Masala",
+      "category": "Chicken Gravy",
+      "price_rm": 20.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chicken-egg-kothu-curry",
+      "name": "Chicken Egg Kothu Curry",
+      "category": "Chicken Gravy",
+      "price_rm": 20.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chettiyar-chicken-curry",
+      "name": "Chettiyar Chicken Curry",
+      "category": "Chicken Gravy",
+      "price_rm": 20.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "butter-chicken-masala",
+      "name": "Butter Chicken Masala",
+      "category": "Chicken Gravy",
+      "price_rm": 20.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "palipalayam-chicken-curry",
+      "name": "Palipalayam Chicken Curry",
+      "category": "Chicken Gravy",
+      "price_rm": 20.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mutton-mutta-curry",
+      "name": "Mutton Mutta Curry",
+      "category": "Mutton Gravy",
+      "price_rm": 27.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mutton-vindaloo",
+      "name": "Mutton Vindaloo",
+      "category": "Mutton Gravy",
+      "price_rm": 27.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chola-nattu-mutton-masala",
+      "name": "Chola Nattu Mutton Masala",
+      "category": "Mutton Gravy",
+      "price_rm": 25.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "prawn-biriyani",
+      "name": "Prawn Biriyani",
+      "category": "Biriyani",
+      "price_rm": 35.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "egg-biriyani",
+      "name": "Egg Biriyani",
+      "category": "Biriyani",
+      "price_rm": 18.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "paneer-biriyani",
+      "name": "Paneer Biriyani",
+      "category": "Biriyani",
+      "price_rm": 21.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mushroom-biriyani",
+      "name": "Mushroom Biriyani",
+      "category": "Biriyani",
+      "price_rm": 19.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "veg-biriyani",
+      "name": "Veg Biriyani",
+      "category": "Biriyani",
+      "price_rm": 17.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "fish-biriyani",
+      "name": "Fish Biriyani",
+      "category": "Biriyani",
+      "price_rm": 27.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mutton-biriyani",
+      "name": "Mutton Biriyani",
+      "category": "Biriyani",
+      "price_rm": 31.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chicken-lollypop-biriyani",
+      "name": "Chicken Lollypop Biriyani",
+      "category": "Biriyani",
+      "price_rm": 27.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chicken-65-biriyani",
+      "name": "Chicken 65 Biriyani",
+      "category": "Biriyani",
+      "price_rm": 27.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chicken-biriyani",
+      "name": "Chicken Biriyani",
+      "category": "Biriyani",
+      "price_rm": 25.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "dindigul-noodles-non-veg",
+      "name": "Dindigul Noodles Non Veg",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 17.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "noodle-egg",
+      "name": "Noodle Egg",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 15.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "dindigul-egg-rice",
+      "name": "Dindigul Egg Rice",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 16.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "dindigul-style-veg-rice",
+      "name": "Dindigul Style Veg Rice",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 15.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "dindigul-noodles-veg",
+      "name": "Dindigul Noodles Veg",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 13.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "rice-egg",
+      "name": "Rice Egg",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 14.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "rice-veg",
+      "name": "Rice Veg",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 13.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "seafood-rice-dindigul",
+      "name": "Seafood Rice Dindigul",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 21.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "szechuan-noodles-non-veg",
+      "name": "Szechuan Noodles Non Veg",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 19.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "szechuan-non-veg-rice",
+      "name": "Szechuan Non-veg Rice",
+      "category": "Fried Rice and Noodles",
+      "price_rm": 17.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "milagu-rasam-rice-nei-podi-kozhi-varuval",
+      "name": "Milagu Rasam Rice & Nei Podi Kozhi Varuval",
+      "category": "Rice Combo",
+      "price_rm": 21.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chicken-biriyani-mutton-chukka",
+      "name": "Chicken Biriyani & Mutton Chukka",
+      "category": "Rice Combo",
+      "price_rm": 50.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "curd-rice-chicken-milagu-varuval",
+      "name": "Curd Rice & Chicken Milagu Varuval",
+      "category": "Rice Combo",
+      "price_rm": 21.2,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "kola-urundai-biriyani-kongunadu-kozhi",
+      "name": "Kola Urundai Biriyani & Kongunadu Kozhi",
+      "category": "Rice Combo",
+      "price_rm": 46.0,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "ghee-sambar-rice-chicken-65",
+      "name": "Ghee Sambar Rice & Chicken 65",
+      "category": "Rice Combo",
+      "price_rm": 21.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "ghee-rice-usilampathi-mutton-chukka",
+      "name": "Ghee Rice & Usilampathi Mutton Chukka",
+      "category": "Rice Combo",
+      "price_rm": 27.1,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "ghee-rice-chicken-varuval",
+      "name": "Ghee Rice & Chicken Varuval",
+      "category": "Rice Combo",
+      "price_rm": 21.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mutton-biriyani-chicken-555",
+      "name": "Mutton Biriyani & Chicken 555",
+      "category": "Rice Combo",
+      "price_rm": 50.4,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "fried-egg-curry",
+      "name": "Fried Egg Curry",
+      "category": "Egg Special",
+      "price_rm": 11.66,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chettinad-curry-omelette",
+      "name": "Chettinad Curry Omelette",
+      "category": "Egg Special",
+      "price_rm": 8.6,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "karandi-omelette",
+      "name": "Karandi Omelette",
+      "category": "Egg Special",
+      "price_rm": 7.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab Jamun",
+      "category": "Dessert",
+      "price_rm": 8.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "fragrant-coconut",
+      "name": "Fragrant Coconut",
+      "category": "Dessert",
+      "price_rm": 8.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "plain-lassi-sweet",
+      "name": "Plain Lassi Sweet",
+      "category": "Drinks",
+      "price_rm": 7.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "chukkumalli-coffee",
+      "name": "Chukkumalli Coffee",
+      "category": "Drinks",
+      "price_rm": 4.8,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "nannari-sarbath",
+      "name": "Nannari Sarbath",
+      "category": "Drinks",
+      "price_rm": 7.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "madras-bru-coffee",
+      "name": "Madras Bru Coffee",
+      "category": "Drinks",
+      "price_rm": 4.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "masala-tea",
+      "name": "Masala Tea",
+      "category": "Drinks",
+      "price_rm": 4.8,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mango-lassi",
+      "name": "Mango Lassi",
+      "category": "Drinks",
+      "price_rm": 8.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "morr",
+      "name": "Morr",
+      "category": "Drinks",
+      "price_rm": 4.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "lime-juice",
+      "name": "Lime Juice",
+      "category": "Drinks",
+      "price_rm": 4.3,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "mint-juilpe",
+      "name": "Mint Juilpe",
+      "category": "Drinks",
+      "price_rm": 7.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    },
+    {
+      "id": "rose-milk",
+      "name": "Rose Milk",
+      "category": "Drinks",
+      "price_rm": 8.5,
+      "available": true,
+      "available_from": null,
+      "available_until": null
+    }
+  ]
+}
